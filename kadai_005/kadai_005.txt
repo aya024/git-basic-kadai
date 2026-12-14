@@ -1,0 +1,46 @@
+aya@fujiyoshiayakanoMacBook-Air ~ % pwd
+/Users/aya
+aya@fujiyoshiayakanoMacBook-Air ~ % cd git_tutorial
+aya@fujiyoshiayakanoMacBook-Air git_tutorial % mkdir git_challenge
+aya@fujiyoshiayakanoMacBook-Air git_tutorial % git init
+Reinitialized existing Git repository in /Users/aya/git_tutorial/.git/
+aya@fujiyoshiayakanoMacBook-Air git_tutorial % cd git_challenge
+aya@fujiyoshiayakanoMacBook-Air git_challenge % git init
+Initialized empty Git repository in /Users/aya/git_tutorial/git_challenge/.git/
+aya@fujiyoshiayakanoMacBook-Air git_challenge % touch hello_world.txt
+aya@fujiyoshiayakanoMacBook-Air git_challenge % echo 'Hello World!' >> hello_world.txt
+
+aya@fujiyoshiayakanoMacBook-Air git_challenge % cat hello_world.txt
+Hello World!
+aya@fujiyoshiayakanoMacBook-Air git_challenge % git add hello_world.txt
+aya@fujiyoshiayakanoMacBook-Air git_challenge % git commit -m "First Commit"
+[main (root-commit) ff365fb] First Commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+aya@fujiyoshiayakanoMacBook-Air git_challenge % echo 'こんにちは、世界！' >> hello_wor
+ld.txt
+aya@fujiyoshiayakanoMacBook-Air git_challenge % cat hello_world.txt
+Hello World!
+こんにちは、世界！
+aya@fujiyoshiayakanoMacBook-Air git_challenge % git add hello_world.txt
+aya@fujiyoshiayakanoMacBook-Air git_challenge % git commit -m "Second Commit"
+[main e04eecf] Second Commit
+ 1 file changed, 1 insertion(+)
+aya@fujiyoshiayakanoMacBook-Air git_challenge % git status
+On branch main
+nothing to commit, working tree clean
+aya@fujiyoshiayakanoMacBook-Air git_challenge % git log
+commit e04eecfc657af9e078b91ff399b117d3a7e91a81 (HEAD -> main)
+Author: Aya024 <dinosaurlove1998@gmail.com>
+Date:   Mon Dec 14 12:04:09 2026 +0900
+
+    Second Commit
+
+commit ff365fb8261af2a3f80e3945153bd40a29c2cffb
+Author: Aya024 <dinosaurlove1998@gmail.com>
+Date:   Mon Dec 14 12:02:01 2026 +0900
+
+    First Commit
+aya@fujiyoshiayakanoMacBook-Air git_challenge % git log --oneline
+e04eecf (HEAD -> main) Second Commit
+ff365fb First Commit
